@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repair Codex Desktop Install"
+  short_description: "Fix Windows Codex install issues"
+  default_prompt: "Use $repair-codex-desktop-install to diagnose and repair Codex desktop installation on Windows."

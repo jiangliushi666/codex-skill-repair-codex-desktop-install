@@ -1,0 +1,9 @@
+*.log
+*.tmp
+*.zip
+*.msixbundle
+*.appxbundle
+*.appx
+*.msix
+Codex-StoreInstaller.exe
+DesktopAppInstaller_Dependencies/
