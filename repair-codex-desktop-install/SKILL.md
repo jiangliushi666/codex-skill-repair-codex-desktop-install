@@ -27,6 +27,12 @@ Use this skill for Windows-only Codex Desktop install recovery. Prefer the offic
 
    The official Codex Windows download link currently resolves to a Microsoft-signed executable installer. Save it as `.exe`; do not treat it as an `.appinstaller` XML file.
 
+   **This step is interactive.** The installer opens a Microsoft Store dialog and downloads
+   nothing until its download button is clicked. While it waits, `Get-DeliveryOptimizationStatus`
+   shows jobs in `Paused` and byte counters stay frozen — that is the dialog waiting for
+   confirmation, not a stalled transfer. Do not kill and relaunch the installer on that symptom;
+   read the dialog first (see `references/troubleshooting.md`, "Interactive Store download dialog").
+
 3. If the user wants Microsoft Store or `winget --source msstore` repaired, run the prerequisite repair from an elevated PowerShell session.
 
    ```powershell
