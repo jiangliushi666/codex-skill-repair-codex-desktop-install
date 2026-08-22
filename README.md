@@ -27,6 +27,16 @@ repair-codex-desktop-install/
     troubleshooting.md
 ```
 
+## 附带工具
+
+```text
+tools/
+  fetch-msstore.zip    # 解压得到 fetch-msstore.exe，直连微软 FE3 接口抓 Store 包
+  README.md            # 校验和、来源与信任说明
+```
+
+不属于 skill 的执行路径，需要时手动解压使用。
+
 ## 安装到 Codex
 
 把 skill 目录复制到你的 Codex skills 目录：
@@ -70,4 +80,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\repair-codex-desktop-insta
 - `diagnose-codex-desktop-install.ps1` 是只读诊断脚本。
 - `install-codex-official.ps1` 只从官方 Microsoft 下载地址获取安装器，并在运行前校验 Authenticode 签名必须为 Microsoft Corporation。
 - `repair-store-prereqs.ps1` 需要管理员权限，可能修改 HKLM 下 Windows Update 相关服务的 ACL、`Start` 值和 `WubLock` 值。
-- 仓库不包含任何二进制安装包，所有安装文件都在运行时从官方来源下载。
+- skill 的脚本自身不携带任何安装包，所有安装文件都在运行时从官方来源下载。
+- 唯一的例外是 `tools/fetch-msstore.zip`，那是一个第三方、无数字签名的工具，脚本不会调用它，只在需要手动捞 Store 包时用。详见 `tools/README.md`。

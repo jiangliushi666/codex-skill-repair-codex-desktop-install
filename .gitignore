@@ -1,6 +1,7 @@
 *.log
 *.tmp
 *.zip
+!tools/fetch-msstore.zip
 *.msixbundle
 *.appxbundle
 *.appx
